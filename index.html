@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Society Admin Panel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <header class="topbar">
+    <div class="topbar-brand"><span class="dot"></span> Sunrise Admin</div>
+    <div class="topbar-search">
+      <span>⌕</span>
+      <input id="global-search" type="text" placeholder="Search modules… (e.g. KYC, parking, GST)" />
+    </div>
+    <div class="topbar-right">
+      <div class="role-switch">
+        Viewing as
+        <select id="role-select">
+          <option value="committee">Committee</option>
+          <option value="treasurer">Treasurer</option>
+          <option value="security_admin">Security Admin</option>
+          <option value="super_admin" selected>Super Admin</option>
+        </select>
+      </div>
+      <div class="avatar">SA</div>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="sidebar"></nav>
+
+  <main class="main">
+    <div class="screen-header">
+      <div class="breadcrumb" id="breadcrumb"></div>
+      <div class="screen-title-row">
+        <h1 class="screen-title" id="screen-title"></h1>
+        <div class="screen-actions" id="screen-actions"></div>
+      </div>
+      <div class="tab-strip" id="tab-strip"></div>
+    </div>
+    <div class="screen-body" id="screen-body"></div>
+  </main>
+
+</div>
+
+<script src="js/components.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
