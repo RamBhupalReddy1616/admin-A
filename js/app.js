@@ -444,6 +444,8 @@
     });
   };
 
+//////////////////////////////////////
+
   /* ---- 2.5 KYC Approval Workflow ---- */
   SCREEN_RENDERERS['kyc'] = (body) => {
     let table;
